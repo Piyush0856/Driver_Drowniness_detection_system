@@ -47,7 +47,7 @@ EAR = (|p2 - p6| + |p3 - p5|) / (2 * |p1 - p4|)
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Laksh4vyas/Driver-Drowsiness.git
+git clone https://github.com/Piyushsharmadev1/Driver-Drowsiness.git
 cd Driver-Drowsiness
 ```
 
@@ -109,8 +109,8 @@ Driver-Drowsiness/
 
 ## 👤 Author
 
-**Laksh Vyas**  
-[GitHub](https://github.com/Laksh4vyas)
+**Piyush Sharma**  
+[GitHub](https://github.com/Piyushsharmadev1)
 
 ---
 
